@@ -1,0 +1,1 @@
+Q187x17 by Darion Kellar: Quantum187 times seventeen, one engine with 3179 divisions, 87 merged quantum repos + 3092 quantum repos to create, extending Q187x16. O(1) routing by name and codename Q187-001 to Q187-3179, SIx Core with 14 HOLD gates and Gemini Argon 4 DECIDER, tighten-only. Python stdlib, offline, deterministic, a sha256 cycle receipt.
